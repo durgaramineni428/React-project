@@ -9,7 +9,6 @@ function App() {
 
   return (
     <div style={styles.container}>
-      <h1>Welcome to React 🚀</h1>
 
       <p>Counter Value: {count}</p>
 
