@@ -10,7 +10,6 @@ function App() {
         <h2>Color Changer 🎨</h2>
 
         <div className="button-group">
-          <button onClick={() => setColor("lightblue")}>Blue</button>
           <button onClick={() => setColor("lightgreen")}>Green</button>
           <button onClick={() => setColor("lightcoral")}>Red</button>
           <button onClick={() => setColor("white")}>Reset</button>
