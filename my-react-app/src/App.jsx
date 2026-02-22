@@ -1,36 +1,25 @@
 import React, { useState } from "react";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0);
-
-  const increase = () => {
-    setCount(count + 1);
-  };
+  const [color, setColor] = useState("white");
 
   return (
-    <div style={styles.container}>
-      <h1>Welcome to React 🚀</h1>
+    <div className="container" style={{ backgroundColor: color }}>
+      <div className="card">
+        <h2>Color Changer 🎨</h2>
 
-      <p>Counter Value: {count}</p>
+        <div className="button-group">
+          <button onClick={() => setColor("lightblue")}>Blue</button>
+          <button onClick={() => setColor("lightgreen")}>Green</button>
+          <button onClick={() => setColor("lightcoral")}>Red</button>
+          <button onClick={() => setColor("white")}>Reset</button>
+        </div>
 
-      <button onClick={increase} style={styles.button}>
-        Increase
-      </button>
+        <p>Current Color: {color}</p>
+      </div>
     </div>
   );
 }
-
-const styles = {
-  container: {
-    textAlign: "center",
-    marginTop: "100px",
-    fontFamily: "Arial",
-  },
-  button: {
-    padding: "10px 20px",
-    fontSize: "16px",
-    cursor: "pointer",
-  },
-};
 
 export default App;
